@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "914001073719",
+    "project_id": "archivage-documents-104dd",
+    "storage_bucket": "archivage-documents-104dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914001073719:android:ee05cc39e0d219880c11b2",
+        "android_client_info": {
+          "package_name": "com.example.ds"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwe1MWE_BM6VUVArqemZ770yUR1yNcI5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
